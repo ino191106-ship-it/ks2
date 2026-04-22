@@ -1,0 +1,17 @@
+C:\C#\DoanQuanlyks2\bin\Debug\DoanQuanlyks2.exe.config
+C:\C#\DoanQuanlyks2\bin\Debug\DoanQuanlyks2.exe
+C:\C#\DoanQuanlyks2\bin\Debug\DoanQuanlyks2.pdb
+C:\C#\DoanQuanlyks2\obj\Debug\DoanQuanlyks2.csproj.AssemblyReference.cache
+C:\C#\DoanQuanlyks2\obj\Debug\DoanQuanlyks2.frmMain.resources
+C:\C#\DoanQuanlyks2\obj\Debug\DoanQuanlyks2.Properties.Resources.resources
+C:\C#\DoanQuanlyks2\obj\Debug\DoanQuanlyks2.csproj.GenerateResource.cache
+C:\C#\DoanQuanlyks2\obj\Debug\DoanQuanlyks2.csproj.CoreCompileInputs.cache
+C:\C#\DoanQuanlyks2\obj\Debug\DoanQuanlyks2.exe
+C:\C#\DoanQuanlyks2\obj\Debug\DoanQuanlyks2.pdb
+C:\C#\DoanQuanlyks2\obj\Debug\DoanQuanlyks2.frmUsers.resources
+C:\C#\DoanQuanlyks2\obj\Debug\DoanQuanlyks2.frmBillandPayment.resources
+C:\C#\DoanQuanlyks2\obj\Debug\DoanQuanlyks2.frmBooking.resources
+C:\C#\DoanQuanlyks2\obj\Debug\DoanQuanlyks2.frmcheckout.resources
+C:\C#\DoanQuanlyks2\obj\Debug\DoanQuanlyks2.frmcustomer.resources
+C:\C#\DoanQuanlyks2\obj\Debug\DoanQuanlyks2.frmroom.resources
+C:\C#\DoanQuanlyks2\obj\Debug\DoanQuanlyks2.frmservice.resources
